@@ -1,0 +1,115 @@
+{
+  "metadata": {
+    "fuente": "https://jsonplaceholder.typicode.com/users",
+    "fechaConsulta": "2026-07-27T04:52:51.093Z",
+    "totalRegistros": 10,
+    "tiemposMs": {
+      "peticion": 624,
+      "procesamiento": 3,
+      "guardado": 6,
+      "total": 633
+    }
+  },
+  "usuarios": [
+    {
+      "id": 1,
+      "nombre": "Leanne Graham",
+      "usuario": "Bret",
+      "correo": "Sincere@april.biz",
+      "telefono": "1-770-736-8031 x56442",
+      "sitioWeb": "hildegard.org",
+      "ciudad": "Gwenborough",
+      "empresa": "Romaguera-Crona"
+    },
+    {
+      "id": 2,
+      "nombre": "Ervin Howell",
+      "usuario": "Antonette",
+      "correo": "Shanna@melissa.tv",
+      "telefono": "010-692-6593 x09125",
+      "sitioWeb": "anastasia.net",
+      "ciudad": "Wisokyburgh",
+      "empresa": "Deckow-Crist"
+    },
+    {
+      "id": 3,
+      "nombre": "Clementine Bauch",
+      "usuario": "Samantha",
+      "correo": "Nathan@yesenia.net",
+      "telefono": "1-463-123-4447",
+      "sitioWeb": "ramiro.info",
+      "ciudad": "McKenziehaven",
+      "empresa": "Romaguera-Jacobson"
+    },
+    {
+      "id": 4,
+      "nombre": "Patricia Lebsack",
+      "usuario": "Karianne",
+      "correo": "Julianne.OConner@kory.org",
+      "telefono": "493-170-9623 x156",
+      "sitioWeb": "kale.biz",
+      "ciudad": "South Elvis",
+      "empresa": "Robel-Corkery"
+    },
+    {
+      "id": 5,
+      "nombre": "Chelsey Dietrich",
+      "usuario": "Kamren",
+      "correo": "Lucio_Hettinger@annie.ca",
+      "telefono": "(254)954-1289",
+      "sitioWeb": "demarco.info",
+      "ciudad": "Roscoeview",
+      "empresa": "Keebler LLC"
+    },
+    {
+      "id": 6,
+      "nombre": "Mrs. Dennis Schulist",
+      "usuario": "Leopoldo_Corkery",
+      "correo": "Karley_Dach@jasper.info",
+      "telefono": "1-477-935-8478 x6430",
+      "sitioWeb": "ola.org",
+      "ciudad": "South Christy",
+      "empresa": "Considine-Lockman"
+    },
+    {
+      "id": 7,
+      "nombre": "Kurtis Weissnat",
+      "usuario": "Elwyn.Skiles",
+      "correo": "Telly.Hoeger@billy.biz",
+      "telefono": "210.067.6132",
+      "sitioWeb": "elvis.io",
+      "ciudad": "Howemouth",
+      "empresa": "Johns Group"
+    },
+    {
+      "id": 8,
+      "nombre": "Nicholas Runolfsdottir V",
+      "usuario": "Maxime_Nienow",
+      "correo": "Sherwood@rosamond.me",
+      "telefono": "586.493.6943 x140",
+      "sitioWeb": "jacynthe.com",
+      "ciudad": "Aliyaview",
+      "empresa": "Abernathy Group"
+    },
+    {
+      "id": 9,
+      "nombre": "Glenna Reichert",
+      "usuario": "Delphine",
+      "correo": "Chaim_McDermott@dana.io",
+      "telefono": "(775)976-6794 x41206",
+      "sitioWeb": "conrad.com",
+      "ciudad": "Bartholomebury",
+      "empresa": "Yost and Sons"
+    },
+    {
+      "id": 10,
+      "nombre": "Clementina DuBuque",
+      "usuario": "Moriah.Stanton",
+      "correo": "Rey.Padberg@karina.biz",
+      "telefono": "024-648-3804",
+      "sitioWeb": "ambrose.net",
+      "ciudad": "Lebsackbury",
+      "empresa": "Hoeger LLC"
+    }
+  ]
+}

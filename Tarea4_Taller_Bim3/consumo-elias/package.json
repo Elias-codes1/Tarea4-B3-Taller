@@ -1,0 +1,22 @@
+{
+  "name": "api-consumo-json",
+  "version": "1.0.0",
+  "description": "Consumo de API pública y persistencia en JSON con manejo asíncrono de errores",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "start": "tsx src/index.ts",
+    "start:error-url": "tsx src/index.ts --url-invalida",
+    "start:timeout": "tsx src/index.ts --timeout-simulado",
+    "build": "tsc"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
